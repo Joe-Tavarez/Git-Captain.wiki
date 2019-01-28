@@ -1,0 +1,1 @@
+**FAQ** for Git-Captain coming soon!
