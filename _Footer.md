@@ -13,7 +13,7 @@ I created this solution because I needed to be able to create, delete, and searc
  5. Search for branches across multiple repos.
  6. Create new branches across multiple repos.
  7. Delete branches across multiple repos.
- 8. Search for open pull requests across multiple repos
+ 8. Search for open pull requests across multiple repos.
 
 ## FAQ
 Coming soon! Depending on interest.
